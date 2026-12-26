@@ -1,0 +1,73 @@
+Dax Aggregate function -
+
+1.sum() - is aggregate function. SUM() adds up all the values in a single column we specify after applying all filters that will impact the formula,
+Power bi SUM function operates over a single column and has no awareness of individual rows in the column, i.e. no row by row evaluation
+
+Examples:
+
+Total Sales = sum(Data1[Sales Price])
+
+Total Cost = sum(Data1[Cost Price])
+
+Total Profit = Data1[Total Sales] - Data1[Total Cost]
+
+
+Total Num = sum(Data2[val1]) + sum(Data2[val2]) + sum(Data2[val3])
+
+
+
+2.sumx() - is the iteration function.SUMX() works through a table row by row to complete the evaluation after applying all filters.
+Power bi SUMX function can operate on a single column and multiple columns in the table and also it can operate row by row in those columns
+
+
+can write above expression using sumx() function.   contain  2 arugments first is table name ,second is column name 
+
+Examples:
+
+1.Total adds = sumx(data2,Data2[val1] + Data2[val2] + Data2[val3])
+
+
+
+2.write DAX function for below  using Product.xls and sales.file 
+
+2.1.Total Sales = Sales[OrderQuantity] * RELATED(Products[ProductPrice])
+
+2.2.Total Cost = Sales[OrderQuantity] * RELATED(Products[ProductCost])
+
+2.3.Total Profit = Sales[Total Sales] - Sales[Total Cost]
+
+
+same with sumx() 
+
+1.Total sales2 = sumx(sales,Sales[OrderQuantity] * RELATED(Products[ProductPrice]))
+
+2.Total cost2 = sumx(Sales,Sales[OrderQuantity] * RELATED(Products[ProductCost]))
+
+3.total profits2 = sumx(sales,Sales[Total sales2] - Sales[Total cost2])
+------------------------------------------------------------------
+
+3.Diff bet column and measures
+
+calculated columns -
+row context
+add colu its extra space 
+refresh page or report function will recall
+compile time 
+
+
+calculated measures - use runtime ,works on reports at runtime ,no/less memory utilization .
+measure evalutes at run time whenever you use slicer on report.
+
+2 types measures can create:
+implicit - created by power bi 
+explicit  - created by developer /programmer
+
+------------------------------------------------------------------
+
+you should know basic dax function then only you can learn or understand advance DAX function in Power BI links for DAX functions .
+
+https://www.enjoysharepoint.com/power-bi-max-and-min/
+https://www.enjoysharepoint.com/power-bi-count-function/
+https://www.enjoysharepoint.com/power-bi-dax-sum-sumx/
+https://www.enjoysharepoint.com/power-bi-dax-logical-functions/
+

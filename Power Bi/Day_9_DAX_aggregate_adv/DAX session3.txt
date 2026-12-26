@@ -1,0 +1,119 @@
+Advance DAX -
+
+1.measure types :
+
+Implicit Measures - created automatically after drag card visual into report .
+can not use this measure into another or with multiple tables
+scope is for same table 
+
+
+Explicit Measures - created by writing DAX function.
+can use with multiple table
+works fasters 
+scope is public or in different tables 
+
+
+2.calculate() Function -This function is most important function in DAX .All 50 excle function such as sumif,sumifs,countif ,countifs,minimumif,minimumifs,max,maxif etc.. all function can replace with Calculate Function in DAX.
+
+In DAX out of 400 function almost 150 function we use with calculate function.before this you completed basic dax function like text ,date,number .buyt henseforth will use calculate function more .
+
+1.find out what is profit done in particular Category Technology sector ?
+
+Ans:
+CategoryTechProfit = CALCULATE(sum(Orders[Profit]),
+Orders[Category]="Technology")
+
+2.Find out in the year 2016 what was the profit received ?
+Ans:
+2020Profit = CALCULATE(sum(Orders[Profit]),year(Orders[Order Date])= 2020)
+
+
+3.find out what was the profit received in the corporate segment ?
+ANS:
+SgementMeasure = CALCULATE(sum(Orders[Profit]),Orders[Segment]="Corporate")
+
+
+4.find out how many times Technology sold in all Regions ?
+ANS:
+CountTech = CALCULATE(count(Orders[Category]),Orders[Category]="Technology")
+
+
+5.Find out how much profit of Technology sold in all region in the year 2019
+ANS:
+Tech2019 = CALCULATE(sum(Orders[Profit]),Orders[Category]="Technology",
+year(Orders[Order Date])=2019)
+
+
+6.Find out Average profit for Technology.
+ANS:
+AvgtechProfit = CALCULATE(AVERAGE(Orders[Profit]),Orders[Category]="Technology")
+
+------------------------------------------------------------------
+
+2.Time Intellegence functions : 
+1.previousDAY,previousyear,previousMonth,previousQuarter
+
+
+1.find out previous day profit.
+
+ANS:
+PrvDayProfit = CALCULATE(sum(Orders[Profit]),PREVIOUSDAY(Orders[Order Date].[Date]))
+
+
+2.find out previous month profit.
+ANS:
+PrvMonthProfit = CALCULATE(sum(Orders[Profit]),PREVIOUSMONTH(Orders[Order Date].[Date]))
+
+3.find out previous year profit
+
+ANS:-
+PrvYearProfit = CALCULATE(sum(Orders[Profit]),
+PREVIOUSYEAR(Orders[Order Date].[Date]))
+
+
+4.find out previous days profit difference.
+
+ANS:
+DiffProfit = sum(Orders[Profit]) - Orders[PrvDayProfit]
+
+---------------------------------------------------------------
+
+2.NextDay ,NextMonth,NextYear,NextQuarter 
+
+1.find out next day profit 
+Ans:
+NextDayProfit = CALCULATE(sum(Orders[Profit]),NEXTDAY(Orders[Order Date].[Date]))
+
+
+2.find out next Month profit
+
+ANS:-
+NextMonthProfit = CALCULATE(sum(Orders[Profit]),
+NEXTMONTH(Orders[Order Date].[Date]))
+
+
+3.quarter and year student will try as assignments
+
+
+4.find out the difference in percentage with previous month profit
+1.calculate prv month profit 
+2.then calculate diff in percentage
+
+Ans:
+PrvMonthProfit = CALCULATE(sum(Orders[Profit]),PREVIOUSMONTH(Orders[Order Date].[Date]))
+
+DiffPercentage = (sum(Orders[Profit]) - Orders[PrvMonthProfit])/100
+
+
+3.Sameperiodlastyear() function - same period (today date compaire 
+with same date ) can get how much profit incresed.
+
+
+Ans:
+samPeriodLstYear = CALCULATE(sum(Orders[Profit]),SAMEPERIODLASTYEAR(Orders[Order Date].[Date]))
+
+
+4.calculate diff  same date with last year date
+
+Ans:
+DiffLatyearporfit = sum(Orders[Profit]) - [samPeriodLstYear]
