@@ -1,0 +1,110 @@
+Basic DAX Introduction :
+
+DAX (Data Analysis Expressions) is a formula language used in tools like Power BI, Excel Power Pivot, and SSAS Tabular.
+It is used to:
+Create calculated columns
+Create measures
+Perform data analysis
+
+DAX is also called a function-based language because most expressions are written using functions, and functions can be nested inside each other.
+
+Data Types in DAX:
+Numeric: Integer, Decimal, Currency
+Other: String (Text), Boolean (TRUE/FALSE), DateTime
+
+DAX formulas can include:
+Functions
+Conditional statements 
+Column and table references
+DAX is a powerful tool in Power BI for data modeling and analysis.
+    
+Main Categories of DAX Functions:
+
+Aggregate Functions → SUM, AVERAGE, MIN, MAX
+Text Functions → LEFT, RIGHT, CONCATENATE
+Date & Time Functions → TODAY, NOW, DATE
+Logical Functions → IF, AND, OR
+
+Advanced DAX Topics :
+Iterator Functions → SUMX, AVERAGEX, COUNTX (operate row by row)
+Time Intelligence Functions → TOTALYTD, SAMEPERIODLASTYEAR, DATEADD
+Table Functions → FILTER, ALL, VALUES
+Information Functions → ISBLANK, ISNUMBER
+Statistical Functions → MEDIAN, STDEV, VAR
+
+Difference Between Excel and DAX Functions :
+
+Excel Functions :
+
+Written inside a cell → =UPPER(A1)
+Works on individual cell or range of cells
+Mainly used for spreadsheet calculations
+
+DAX Functions :
+
+Applied on columns or entire tables
+Used inside Power BI for calculated columns and measures
+Designed for data modeling and analysis
+
+
+DAX Components / Elements :
+
+Calculated Column :
+Created inside a table
+Computed row by row
+Stored in the data model
+Measure (Calculated Measure) :
+Used for dynamic calculations
+Calculated at runtime (not stored)
+Depends on filters and visuals
+
+Types of DAX Functions :
+
+Text Functions :
+UPPER, LOWER, CONCATENATE, LEN, TRIM, LTRIM, RTRIM etc.
+
+UpperCase = UPPER(Text1Data[Customer Name])
+LowerCase = LOWER(Text1Data[Ship Mode])
+LenName = LEN(Text1Data[Customer Name])
+LeftChar = LEFT(Text1Data[Product ID], 3)
+MidChar = MID(Text1Data[Product ID], 5, 2)
+RightChar = RIGHT(Text1Data[Product ID], 8)
+
+Concat1 = CONCATENATE(Text2Data[Category], Text2Data[Sub-Category])
+
+Concat2 = Text2Data[Category] & Text2Data[Sub-Category] & Text2Data[Product ID]
+
+Concat3 = Text2Data[Category] & "-" & Text2Data[Sub-Category] & "-" & Text2Data[Product ID]
+
+
+Date Functions :
+
+Two methods to use Date functions
+
+Method 1 : Using Date as Property
+
+Day = Orders[Order Date].[Day]
+MonthName = Orders[Order Date].[Month]
+MonthNo = Orders[Order Date].[MonthNo]
+Year = Orders[Order Date].[Year]
+
+Method 2 : Using Functions
+
+Day2 = DAY(Orders[Order Date])
+Month2 = MONTH(Orders[Order Date])
+Year1 = YEAR(Orders[Order Date])
+
+Logical Functions :
+IF, IFERROR, AND, OR
+Status = IF(Logical1Data[Profit] > 0, "Profit", "Loss")
+Output1 = Logical1Data[Quantity] / Logical1Data[Discount]
+
+To handle error use IFERROR()
+
+Output2 = IFERROR(Logical1Data[Quantity] / Logical1Data[Discount], 0)
+
+Result1 = AND(Logical2Data[Maths] > 50, Logical2Data[Physics] > 50)
+Result2 = IF(AND(Logical2Data[Maths] > 50, Logical2Data[Physics] > 50), "Pass", "Fail")
+Prefix = IF(Logical3Data[Gender] = "M", "Mr.", "Mrs.")
+Name = Logical3Data[Prefix] & Logical3Data[FirstName]
+
