@@ -1,0 +1,123 @@
+Time Int functions contd...
+
+5.DateADD() function - is used to calculate days,months year wise back profit .
+
+
+1.find out profit done in 3 days back.
+
+Ans:
+3daysbackProfit = CALCULATE(sum(Orders[Profit]),
+DATEADD(Orders[Order Date].[Date],-3,DAY))
+
+
+2.Find out profit done in 3 days ahed.
+
+Ans:
+3daysahedProfit = CALCULATE(sum(Orders[Profit]),
+DATEADD(Orders[Order Date].[Date],3,DAY))
+
+
+3.Find out profit done in 3 months back.
+
+Ans:
+3monthsbackProfit = CALCULATE(sum(Orders[Profit]),
+dateadd(Orders[Order Date].[Date],-3,MONTH))
+
+
+---------------------------------------------------------------
+
+Table functions - filter,all,summarize,Topn,calendar table 
+
+1.filter() - apply condition and create new table from the existing one.
+
+
+1.Create a new table where state is Calfornia.
+Ans:
+CalforniaTable = filter(Orders,Orders[State]="California")
+
+
+2.create table only for data south region.
+ANS:-
+SouthRegion = FILTER(Orders,Orders[Region] ="South")
+
+
+
+2.All functions () -
+-multiple usages of functions,
+-you can find out unique value from table ,can do permitation- combination of tha column and create new table with that
+
+
+1.create table with unique value
+
+RegionsTable = all(Orders[Region])
+
+SegmentTable = all(Orders[Segment])
+
+2.lets take both this time permitation and combination.
+ will generate 13 rows 5*3 
+every region should have every segment
+
+RegionSegment = all(Orders[Region],Orders[Segment])
+
+
+3.summarize() - is similar to pivot table in excel
+creates summary the input table groupped by the specific column.
+
+1.calculate total sales by using category and create summary table 
+
+ANS:
+CategorySales = SUMMARIZE(Orders,Orders[Category],"Total Sales",sum(Orders[Sales]))
+
+
+2.
+ANS:
+RegionProfit = SUMMARIZE(orders,Orders[Region],"total Profit",sum(Orders[Profit]))
+
+
+4.TopN () function -find out the topN records based Sales/Profit.
+
+TopN10 1st EX1 = topn(10,Orders,Orders[Profit])
+
+top10records = TOPN(10,Orders,Orders[Sales])
+
+
+
+
+5.calendarauto() function - create auto calendar table with data value.it cotainsmin date ,max date in that table.
+
+Calendar = CALENDARAUTO()
+Calendar = CALENDARAUTO(3) // in some countries fiscal year start with April
+Calendar = CALENDARAUTO(5) // in some countries fiscal year start with June
+
+
+//add day column into calendar table writing below function 
+day = 'calendar'[Date].[Day]
+
+//add MonthNo column into calendar table writing below function 
+MonthNo = 'Calendar'[Date].[MonthNo]
+
+//add QuarterNO column
+QuarterNo = 'Calendar'[Date].[QuarterNo]
+
+//add YearNo column 
+YearNO = 'Calendar'[Date].[Year]
+
+
+---------------------------------------------------------------
+
+
+Quick Measures - its blessing in Power BI .reduces lots work .instead of writing 
+DAX formula can use ready made quick measure by dragging value and fields in that.
+
+1.MTD,QTD,YTD -
+for above use quick measure to create MTD,QTD,YTD,without writing formula
+or without touch keyboard.
+ 
+In Quick Measure readymade formulas written for every dax function type.
+you need to drag value and select function.
+its shows the same result which done eariler all examples
+
+
+2.Concatenated List of Values
+
+3.star rating in quick measure
