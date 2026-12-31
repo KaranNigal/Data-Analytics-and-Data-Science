@@ -1,0 +1,56 @@
+Tableau Visualization -
+1.worksheet - each sheet can contain 1 chart/visual .can format all sheets as par our need.
+2.dashboard - collection sheets created dahsbaoard similar to report.dashbaord can format as par need.
+3.story telling - another option for visualization is story creation manually.this one also can format.
+
+
+
+1.dashboard - collection sheets created dahsbaoard similar to report.dashbaord can format as par need.
+
+tiled and floating option are present for dashboard size /layout
+show dashboard title 
+
+Dahsboard Objects:can use 
+
+container - horizontal container ,vertical container,
+download ,nevigation,image ,text objects,web page
+
+
+2.Story Telling - Story points are basically a sequential way of visualizing your analyzed  data.
+supppose you are creating multiple graphs ,maps in your workbook and you want to
+display in a one go at one place in a sequential manner.you have to take help of story points in Tableau.
+
+so it makes our work easy to find out where we have to invest.where we have to reduce the work itself.
+story telling is fully interactive.
+
+
+can format
+can  have layout-->nevigator style - caption box,number,dot,arrow
+can apply title 
+
+----------------------------------------------------------------
+
+Filter in Tableau -
+
+you add any column in filter -->show filter option present-under thant many options
+are present like 
+single value (list)
+single value (dropdown list)
+single value silder
+multivalue list
+multi value dropdown
+multivalue custom list
+wild card match
+
+show filter
+
+creating parameter with filter - to privide dynamic value need paramter or to get topN value
+
+show parameter 
+
+
+check recording for practical 
+
+
+
+
