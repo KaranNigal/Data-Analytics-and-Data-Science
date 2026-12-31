@@ -1,0 +1,105 @@
+union and join done last session .
+
+1.Relationship - creating link bet multiple table so that can work 
+with mutliple tables 
+
+helps you to create Data Model.
+
+types of rleationship
+1.one - many 
+2.many - one 
+3.many - many 
+
+
+1.use sample store file and create data model 
+indentify relationship
+
+2.use AmazingMartEU2 file create data model 
+indentify relationship
+
+------------------------------------------------------------------
+
+Tableau Function - built in lib function are present.different types / category function are present e.g.
+
+1.text /string
+2.maths
+3.agg 
+4.logical 
+5.user 
+6.table function and many more.....
+
+
+calculated field :Tableau Calculated fields can be used to create new dimensions such as segments, or new measures such as ratios or sums. 
+-They can be used with any data type, various functions and aggregations, logical operators, making the calculated results virtually limitless.
+-new field added with calculation /customized field.
+-first you write calculation then it goes for aggregation
+
+many reasons for using calcution fields in Tableau.
+
+1. to use different filters to remove unwanted result for 
+better analysis.
+2.To calculate ratios across different variables in Tableau, saving database processing and storage resources
+3.To convert the data type of a field, such as converting string to date
+4.To aggregate data
+
+
+1.text /String :upper,lower,trim,len,contains,endswith and many more.....
+
+upper([Customer Name])
+lower([Customer Name])
+len([Customer Name])
+left([Product ID],3)
+
+student will try.
+mid(),right()
+
+
+CONTAINS([Sub-Category],'es')
+ENDSWITH([Sub-Category],'e')
+ENDSWITH([Sub-Category],'es')
+
+
+2.AGG function - sum,min,max,count ,avg
+
+sum([Sales])
+avg([Profit])
+
+min([Sales])
+max([Sales])
+CEILING(sum([Sales]))
+floor(sum([Sales]))
+
+3.logical function -can use any where in the visualization like line ,bar cross tab 
+
+create bar chart using subcategory and profit then will show 
+profit >75 = high profit
+profit < 75 = low profit
+
+will do this using if else logical statement.
+
+if sum([Profit]) >= 40000 THEN "High Profit"
+ELSE
+    "Low Profit"
+END
+
+
+if sum([Profit])>=40000 THEN "high profit"
+ELSEIF SUM([Profit])>20000 THEN "mediam profit"
+ELSE "low profit"
+END
+
+
+
+4.Table function - index,rank ,dense_rank _rank_modified 
+,rank_unique
+
+
+index() - giving number to data order wise 
+
+rank(sum([Sales])) -provide rank depend 
+
+RANK_DENSE(sum([Sales]))
+
+RANK_MODIFIED(sum([Sales]))
+
+RANK_UNIQUE(sum([Sales]))

@@ -1,0 +1,188 @@
+Tableau Notes (Introduction)
+
+BI Tool - Tableau
+Tableau is a Business Intelligence (BI) tool used for data visualization and data analysis. 
+It helps users create interactive dashboards and reports from data.
+
+Many companies use Tableau to analyze data and make business decisions.
+
+
+Tableau Products
+
+1. Tableau Desktop
+Used to create dashboards and visualizations.
+Paid tool.
+Free 14-day trial available.
+Cost: approximately $75 per user per month.
+
+2. Tableau Server
+Used to share dashboards inside an organization.
+
+3. Tableau Cloud
+Used to publish dashboards on the cloud.
+
+4. Tableau Public
+Free version.
+Data and dashboards are publicly visible.
+Available free for unlimited use.
+
+
+Download and Install Tableau Public
+
+Website:
+https://public.tableau.com/app/discover
+
+Steps:
+1. Visit the website
+2. Click Download Tableau Public
+3. Fill the form with your details
+4. Create an account
+5. Provide personal email ID and password
+
+
+Tableau Interface
+
+Connect to Data Source
+
+Tableau can connect to more than 100 data sources such as:
+Excel
+CSV
+MySQL
+SQL Server
+Google Sheets
+Other databases
+
+Note:
+In Tableau Public, you can connect only to Excel or CSV files.
+For other sources, you must use Tableau Desktop trial version.
+
+
+Data Source Interface
+
+After loading data into Tableau, the Data Source page appears.
+
+In this interface you can perform many operations such as:
+Rename source connection
+Rename columns
+Create aliases
+Sort data
+View data
+Hide or unhide columns
+View metadata
+Change data types
+Split columns
+Create calculated fields
+
+
+Data Types in Tableau
+
+Tableau supports 6 main data types:
+
+1. String (Text values)
+2. Number (Whole)
+3. Number (Decimal)
+4. Boolean (True or False)
+5. Date
+6. Date and Time
+
+Tableau automatically assigns data types when data is loaded.
+You can also change the data type manually if needed.
+
+
+Worksheet in Tableau
+
+A Worksheet is the area where we create visualizations such as charts and graphs.
+
+A Tableau workbook can contain:
+Multiple Worksheets
+Multiple Dashboards
+Multiple Data Sources
+
+
+Dimensions and Measures
+
+When data is loaded into Tableau, it is divided into two parts:
+
+Dimensions
+Dimensions contain qualitative data such as:
+Text
+Category
+Geographical data
+Dates
+
+Examples:
+Customer Name
+Country
+Product Category
+
+Measures
+Measures contain numeric values used for calculations.
+
+Examples:
+Sales
+Profit
+Quantity
+Revenue
+
+Using Dimensions and Measures we can create different visualizations.
+
+
+Tableau Charts
+
+Tableau supports many charts. Some commonly used charts are:
+
+Bar Chart
+Stacked Bar Chart
+Line Chart
+Pie Chart
+Map
+Tree Map
+Scatter Plot
+Text Table
+Packed Bubble Chart
+Waterfall Chart
+Funnel Chart
+
+Charts can be created quickly using drag and drop.
+
+
+Marks Pane
+
+In Tableau, every element shown in the visualization is called a Mark.
+
+By default the Bar chart mark type is selected.
+
+The Marks Pane provides the following options:
+Color
+Size
+Label
+Detail
+Tooltip
+
+These options help customize the chart appearance.
+
+
+Tableau Formatting
+
+Tableau provides formatting options such as:
+Font
+Alignment
+Shading
+Borders
+Grid lines
+
+
+Saving and Publishing Workbook
+
+Save locally:
+File -> Save As (.twb or .twbx)
+
+Publish to Tableau Public:
+1. Login to Tableau Public account
+2. Click Save to Tableau Public
+3. Workbook will be published online
+
+You can share it as:
+Web page
+Link
+Embedded dashboard

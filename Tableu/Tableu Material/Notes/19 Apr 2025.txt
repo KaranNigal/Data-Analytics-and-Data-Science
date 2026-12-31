@@ -1,0 +1,67 @@
+BI tool - Tableau 
+
+Salesforce product 
+
+Tableau porducts :
+Tableau server
+Tableau cloud
+Tableau Dekstop - free only 14 days .$75 par month par user
+Tableau public is - free 365 days.
+
+download install - Tableau public
+
+https://public.tableau.com/app/discover
+
+fill the form provides details
+
+create account - provide personal mail id ,password 
+
+
+Tableau Interface -
+
+
+-- Connect to source (EXcel or csv)
+tableau can connect more than 100 sources including databases.But in the public desktop we can connect to only excel or csv file .for further
+sources can use tableau Desktop trail version .
+
+once the data loaded into tableau DataSource interface try to understand taht interface and can perform many thing into data source 
+like rename source connection,rename column,creating alias ,sorting ,view data ,hide /unhide column,meta data of data ,change data type,
+split and many more .....
+
+-- Data type in tableau : total 6
+String, Number, Boolean and datetime 
+Tableau automatically assigns the data types. Contrarily, 
+you can also change some of the data types if it satisfies the data conversion rule
+
+Worksheet in tableau :
+
+workSheet interface - containing 1 or more sheet for visualization including data sources
+
+-can load data from any sources. how tableau recoginzed these databases can be excel,mysql,csv,msssql etc
+whenever you load data into tableau it is divided into 2 part i.e Dimensions and measures
+
+Dimensions - text ,gerographical data ,dates
+measures - number,float values,figures 
+
+using Dimensions & measures can create different charts. total 24 charts available in tableau.list is given below:
+bar ,stacked bar ,line ,pie,map,tree map,waterfall charts,basic funnel chart and many more.in 30 sec only you can create any chart in tableau.you need practice only.
+
+
+1.8 Marks Pane :
+- by default bar is called mark in tableau
+-marks pane provides you - colour,size,label,detail,tooltip for view .
+-every element present in view called as marks and apply all makrs pane properties.
+
+
+Tableau Charts - supports bar,pie,map,text table,line ,scatter ,packed bubble,tree map charts for visualization 
+
+
+Tableau formating - font ,align,shading ,border ,lines can do formating with mentioned options.
+
+
+
+Save tableau workbook on tableau public .then log in to account .
+-download --> tabelau workbook
+
+save publish workbook as email ,web page 
+
